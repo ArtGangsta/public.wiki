@@ -12,5 +12,5 @@ Be respectful to others and their opinions. This is a free-speech room, as long 
 
 5.  Keep it PG.
 
-    **The best way to combat speech you don't agree with is more speech**
+    ## The best way to combat speech you don't like is with more speech
 
