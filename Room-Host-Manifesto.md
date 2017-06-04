@@ -1,5 +1,7 @@
 # Room-Host Manifesto
 
+Read and understand [[_Open Chat_]]
+
 1. No power-trips / No tyranny.  Keep your own drama out of the room.  People look at the room hosts to set the tone of the room.  If you're in a bad mood, keep it out of chat.  People should understand you're here to help.
 
 2. Be friendly to guests.  Try to help them.
