@@ -1,3 +1,5 @@
+Rules for all chatters.
+
 Be respectful to others and their opinions. This is a free-speech room, as long as you don't violate the TOS. Keep profanity and hate outside. Everyone is welcome.
 
 1. Follow all the Terms-of-service of the site -- no bigotry, personal attacks, obscenity, etc.
