@@ -20,5 +20,3 @@ Read and understand the "Rules for all chatters" --> [[Open Chat]]
     Examples:
         - referring to someone as a "ho" in a derogatory manner is different than someone saying, "hey ho where you been!"
         - saying, "omg fuken raining all-today" is not the same as "you fuken loser fuk off"
-
-9. 
