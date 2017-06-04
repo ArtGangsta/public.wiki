@@ -1,5 +1,7 @@
 _**Rules for all chatters.**_
 
+Chat room: https://www.wireclub.com/chat/room/_open_chat_
+
 Be respectful to others and their opinions. This is a free-speech room, as long as you don't violate the TOS. Keep profanity and hate outside. Everyone is welcome.
 
 1. Follow all the Terms-of-service of the site -- no bigotry, personal attacks, obscenity, etc.
