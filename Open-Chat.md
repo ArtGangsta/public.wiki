@@ -8,5 +8,9 @@ Be respectful to others and their opinions. This is a free-speech room, as long 
 
 3.  This room encourage diverse opinions.  This also means you have to tolerance for others voicing opinions you may disagree with.  It's okay to disagree, but address the issue, without attacking.
 
+4.  This is not really a room to flirt or hook up.  Try another User Room such as "Not Quite Innocent" or "Adult Women and Attractive Men".  This room is about current events, news, music, etc.
+
+5.  Keep it PG.
+
     **The best way to combat speech you don't agree with is more speech**
 
