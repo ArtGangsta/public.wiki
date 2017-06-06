@@ -6,7 +6,7 @@ Be respectful to others and their opinions. This is a free-speech room, as long 
 
 1. Follow all the Terms-of-service of the site -- no bigotry, personal attacks, obscenity, etc.
 
-2.  Treat everyone with respect.  Do not attack people personally.
+2.  Treat everyone with respect.  No personal attacks.
 
 3.  This room encourage diverse opinions.  This also means you have to tolerance for others voicing opinions you may disagree with.  It's okay to disagree, but address the issue, without attacking.
 
