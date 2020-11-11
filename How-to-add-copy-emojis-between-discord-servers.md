@@ -23,4 +23,4 @@ If you're using desktop browser, it's easy to get the URL address.  Simply go to
 
 You can also do this on mobile if you use a mobile browser, but most likely you're using the app on mobile.  The steps to obtain the URL of an emoji using the mobile are slightly more complex, but still not too bad.
 
-1. Go to a channel where you can see
+1. Go to a channel where you can access the emoji and type the characters colon followed by dash (minus).  Should look like this: `:-` 
