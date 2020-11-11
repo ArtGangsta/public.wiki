@@ -33,3 +33,5 @@ Now that you have the ID, what you want to do is type a URL that looks like this
           https://cdn.discordapp.com/emojis/738710702675591188.gif?v=1
 
 That's the ID of the image.   If you type that, you should see the actual image of the emoji.   You can use that URL with the other instructions above, such as with the "add" command with the bot, or download the image to your device to upload later from the server settings' Emoji section.
+
+There are also a lot of videos on youtube that show you how to do this.  At the time of this writing, there's a video that shows you some of these steps: https://youtu.be/SN1FKqy2sr0
